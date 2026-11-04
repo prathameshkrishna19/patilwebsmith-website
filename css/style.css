@@ -38,6 +38,25 @@ button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; background: none; border: 0; padding: 0; }
 :focus-visible { outline: 2px solid hsl(0 0% 83%); outline-offset: 3px; }
 
+/* ---------- Logo ---------- */
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.logo span {
+  font-family: 'Instrument Serif', serif;
+}
+
 /* ---------- liquid glass (from the brief) ---------- */
 .liquid-glass {
   background: rgba(255, 255, 255, 0.01);
@@ -118,7 +137,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .btn[disabled] { opacity: .5; pointer-events: none; }
 
 /* ---------- navigation ---------- */
-.site-header.hero { position: relative; z-index: 10; }
+.site-header.hero { position: relative; z-index: 50; }
 .site-header.sticky {
   position: sticky; top: 0; z-index: 50;
   border-bottom: 1px solid rgba(255,255,255,.05);
@@ -284,7 +303,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 /* CTA band */
 .cta-band { padding: 5rem 2rem; }
-.cta-inner { max-width: 64rem; margin: 0 auto; text-align: center; padding: 4rem 2rem; border-radius: 2rem; }
+.cta-inner { max-width: 51rem; margin: 0 auto; text-align: center; padding: 4rem 2rem; border-radius: 2rem; }
 .cta-inner h2 { font-size: 2.25rem; line-height: .98; letter-spacing: -1.5px; max-width: 48rem; margin: 0 auto; }
 .cta-inner p { margin: 1.25rem auto 0; max-width: 42rem; color: var(--mut); line-height: 1.625; }
 .cta-inner .btn { margin-top: 2.5rem; }
