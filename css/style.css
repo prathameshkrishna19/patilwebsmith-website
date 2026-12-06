@@ -210,7 +210,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 /* ---------- inner page hero ---------- */
 .wrap { max-width: 80rem; margin: 0 auto; padding: 0 2rem; }
-.page-hero .wrap { padding-top: 3.5rem; padding-bottom: 2.5rem; }
+.page-hero .wrap { padding-top: 1.5rem; padding-bottom: 2.5rem; }
 .ph-grid { display: grid; gap: .5rem; align-items: center; }
 .ph-grid.center { text-align: center; }
 .ph-grid.center .ph-text { max-width: 56rem; margin: 0 auto; }
@@ -218,12 +218,11 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .ph-text p { margin-top: 1.5rem; max-width: 36rem; color: var(--mut); font-size: 1rem; line-height: 1.625; }
 .ph-actions { margin-top: 2rem; }
 .badge { display: inline-flex; border-radius: 9999px; padding: .25rem .75rem; font-size: .75rem; font-weight: 500; margin-bottom: 1.5rem; }
-.scene { position: relative; width: 100%; height: 300px; }
+.scene { position: relative; width: 100%; }
 .scene canvas { display: block; width: 100%; height: 100%; }
 
 /* ---------- sections ---------- */
-.section { max-width: 80rem; margin: 0 auto; padding: 3.5rem 2rem; }
-.section.big { padding-top: 6rem; padding-bottom: 6rem; }
+.section { max-width: 80rem; margin: 0 auto; padding: 2.5rem 2rem; }
 .section.narrow { max-width: 64rem; padding-top: 1.5rem; padding-bottom: 1.5rem; }
 .sec-head { max-width: 48rem; margin-bottom: 3rem; }
 .sec-head.flush { margin-bottom: 2rem; }
@@ -302,7 +301,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .info-row dt { font-size: .875rem; color: var(--mut); }
 
 /* CTA band */
-.cta-band { padding: 5rem 2rem; }
+.cta-band { padding: 0rem 2rem; }
 .cta-inner { max-width: 51rem; margin: 0 auto; text-align: center; padding: 4rem 2rem; border-radius: 2rem; }
 .cta-inner h2 { font-size: 2.25rem; line-height: .98; letter-spacing: -1.5px; max-width: 48rem; margin: 0 auto; }
 .cta-inner p { margin: 1.25rem auto 0; max-width: 42rem; color: var(--mut); line-height: 1.625; }
@@ -397,7 +396,6 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   .hero-sub { font-size: 1.125rem; }
   .ph-text h1 { font-size: 3.75rem; }
   .ph-text p { font-size: 1.125rem; }
-  .scene { height: 380px; }
   .sec-head h2, .cta-inner h2 { font-size: 3rem; }
   .sec-head p { font-size: 1.125rem; }
   .cols-2, .cols-3, .cols-4 { grid-template-columns: repeat(2, 1fr); }
@@ -426,7 +424,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 @media (min-width: 1024px) {
   .nav-links { gap: 2rem; }
   .ph-grid.has-scene { grid-template-columns: 1fr 1fr; }
-  .page-hero .wrap { padding-top: 5rem; }
+  .page-hero .wrap { padding-top: 0.5rem; }
   .scene { height: 480px; }
   .cols-3 { grid-template-columns: repeat(3, 1fr); }
   .cols-4 { grid-template-columns: repeat(4, 1fr); }
